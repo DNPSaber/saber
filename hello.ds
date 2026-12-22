@@ -1,5 +1,5 @@
 print (12 + 30);
 print （55 + 25）；
 print ("hello saber!");
-print "sajh\
-print 121
+print ("sajh\nsa")
+print (121)
